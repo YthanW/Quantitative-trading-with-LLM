@@ -1,0 +1,201 @@
+ticker,date,event_type,sentiment_score,confidence,horizon,positive_drivers,negative_drivers,summary,source_id
+CAG,2022-01-06,earnings_call,0.6786027789115906,0.865895938873291,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CAG:2022-01-06
+PLD,2022-01-19,earnings_call,0.48311026096343995,0.7748731255531311,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:PLD:2022-01-19
+AAL,2022-01-20,earnings_call,0.2892010688781738,0.816306221485138,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:AAL:2022-01-20
+FITB,2022-01-20,earnings_call,0.6964135885238647,0.8799504637718201,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:FITB:2022-01-20
+MMM,2022-01-25,earnings_call,-0.0520790696144104,0.7374731540679932,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=2, positive=1; aggregate=neutral.",strux:MMM:2022-01-25
+INTC,2022-01-26,earnings_call,0.7082685470581055,0.8980243921279907,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:INTC:2022-01-26
+AAPL,2022-01-27,earnings_call,0.45092101097106935,0.7437233328819275,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:AAPL:2022-01-27
+EXTR,2022-01-27,earnings_call,0.4407734632492065,0.7285981059074402,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:EXTR:2022-01-27
+KLAC,2022-01-27,earnings_call,0.756169068813324,0.945830512046814,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:KLAC:2022-01-27
+MMC,2022-01-27,earnings_call,0.6914495229721069,0.8794835925102233,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:MMC:2022-01-27
+MO,2022-01-27,earnings_call,0.2747166156768799,0.8344175696372986,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:MO:2022-01-27
+VLO,2022-01-27,earnings_call,0.6652627468109131,0.8545036435127258,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:VLO:2022-01-27
+CVX,2022-01-28,earnings_call,-0.016036128997802733,0.8626431703567505,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=3, positive=1; aggregate=neutral.",strux:CVX:2022-01-28
+EBC,2022-01-28,earnings_call,0.7440479278564454,0.932797908782959,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:EBC:2022-01-28
+CACC,2022-01-31,earnings_call,-0.28141087889671323,0.728276401758194,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=3; aggregate=negative.",strux:CACC:2022-01-31
+AGNC,2022-02-01,earnings_call,0.05073941946029663,0.7643264532089233,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=1, positive=2; aggregate=neutral.",strux:AGNC:2022-02-01
+ENTG,2022-02-01,earnings_call,0.7538628935813904,0.9383171558380127,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:ENTG:2022-02-01
+GILD,2022-02-01,earnings_call,0.6516918659210205,0.8417148590087891,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:GILD:2022-02-01
+NXPI,2022-02-01,earnings_call,0.7480836510658264,0.9358896374702453,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:NXPI:2022-02-01
+UPS,2022-02-01,earnings_call,0.7254613757133483,0.9139930605888367,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:UPS:2022-02-01
+ARWR,2022-02-02,earnings_call,0.29357377290725706,0.7322860360145569,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:ARWR:2022-02-02
+AMZN,2022-02-03,earnings_call,0.21284701824188232,0.8088813900947571,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=2, positive=2; aggregate=positive.",strux:AMZN:2022-02-03
+HUBB,2022-02-03,earnings_call,0.5272968053817749,0.8806423068046569,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:HUBB:2022-02-03
+SNA,2022-02-03,earnings_call,0.4088154911994934,0.868855893611908,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:SNA:2022-02-03
+CPT,2022-02-04,earnings_call,0.3467379927635193,0.7974569916725158,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:CPT:2022-02-04
+RCL,2022-02-04,earnings_call,0.6104817271232605,0.7978344321250915,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:RCL:2022-02-04
+CRNT,2022-02-07,earnings_call,0.5410033345222474,0.8288867175579071,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CRNT:2022-02-07
+TTWO,2022-02-07,earnings_call,0.6819333076477051,0.8708541989326477,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:TTWO:2022-02-07
+CNC,2022-02-08,earnings_call,0.5739710807800293,0.7630510568618775,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CNC:2022-02-08
+PFE,2022-02-08,earnings_call,0.49736868143081664,0.8345015525817872,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:PFE:2022-02-08
+SPGI,2022-02-08,earnings_call,0.5248112440109253,0.901944375038147,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:SPGI:2022-02-08
+SYY,2022-02-08,earnings_call,0.6702843308448792,0.8553628325462341,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:SYY:2022-02-08
+AVXL,2022-02-09,earnings_call,0.11051696538925171,0.7366693258285523,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=4, positive=1; aggregate=neutral.",strux:AVXL:2022-02-09
+CGC,2022-02-09,earnings_call,0.6981874704360962,0.8869987845420837,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CGC:2022-02-09
+MGM,2022-02-09,earnings_call,0.6573569297790527,0.8436869263648987,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:MGM:2022-02-09
+UBER,2022-02-09,earnings_call,0.7100146532058715,0.9002351284027099,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:UBER:2022-02-09
+BIOX,2022-02-10,earnings_call,0.4927451968193054,0.7883005857467651,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:BIOX:2022-02-10
+DXCM,2022-02-10,earnings_call,0.5197216391563415,0.8805769681930542,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:DXCM:2022-02-10
+ANET,2022-02-14,earnings_call,0.4289238452911377,0.7173637509346008,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:ANET:2022-02-14
+APP,2022-02-16,earnings_call,0.5377322793006897,0.8992722749710083,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:APP:2022-02-16
+AXTI,2022-02-16,earnings_call,0.70482919216156,0.8863984107971191,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:AXTI:2022-02-16
+BCOV,2022-02-16,earnings_call,0.2698999881744385,0.709489929676056,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:BCOV:2022-02-16
+CNDT,2022-02-16,earnings_call,0.5445648431777954,0.847158670425415,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CNDT:2022-02-16
+WELL,2022-02-16,earnings_call,0.6724997997283936,0.8611753582954407,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:WELL:2022-02-16
+DLR,2022-02-17,earnings_call,0.6616425395011902,0.8512076139450073,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DLR:2022-02-17
+WMT,2022-02-17,earnings_call,0.6307816863059997,0.8190943360328674,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:WMT:2022-02-17
+DKNG,2022-02-18,earnings_call,0.6492151618003845,0.8365978121757507,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DKNG:2022-02-18
+AHCO,2022-02-24,earnings_call,0.693122136592865,0.8815633535385132,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:AHCO:2022-02-24
+AMT,2022-02-24,earnings_call,0.7125742554664611,0.901139783859253,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:AMT:2022-02-24
+CLNE,2022-02-24,earnings_call,0.6864597082138062,0.8633268594741821,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CLNE:2022-02-24
+NCLH,2022-02-24,earnings_call,0.40211139917373656,0.7338433861732483,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:NCLH:2022-02-24
+AMBA,2022-02-28,earnings_call,0.46733776330947874,0.7887116551399231,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:AMBA:2022-02-28
+EYE,2022-02-28,earnings_call,0.7400119066238403,0.9241522669792175,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:EYE:2022-02-28
+BGFV,2022-03-01,earnings_call,-0.11977114081382752,0.6965987622737885,1q,[],[],"FinBERT classified 5 chunk(s) as negative=3, positive=2; aggregate=neutral.",strux:BGFV:2022-03-01
+BNGO,2022-03-01,earnings_call,0.3800036311149597,0.716367769241333,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:BNGO:2022-03-01
+CLPT,2022-03-01,earnings_call,0.6836120009422302,0.8698498249053955,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CLPT:2022-03-01
+CTMX,2022-03-01,earnings_call,0.29959282875061033,0.8087477445602417,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:CTMX:2022-03-01
+DIBS,2022-03-01,earnings_call,0.5374572157859803,0.7270902276039124,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DIBS:2022-03-01
+DOMO,2022-03-01,earnings_call,0.23547916412353515,0.7100063562393188,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:DOMO:2022-03-01
+FSLR,2022-03-01,earnings_call,0.6137051463127137,0.8015859007835389,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:FSLR:2022-03-01
+OKE,2022-03-01,earnings_call,0.6849533200263977,0.87446528673172,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:OKE:2022-03-01
+ATRO,2022-03-02,earnings_call,-0.17093093395233155,0.7142864823341369,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=4; aggregate=negative.",strux:ATRO:2022-03-02
+CNSL,2022-03-03,earnings_call,0.6886329770088195,0.877151083946228,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CNSL:2022-03-03
+DADA,2022-03-08,earnings_call,0.6658252000808715,0.8559430718421936,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DADA:2022-03-08
+MDB,2022-03-08,earnings_call,0.32303805351257325,0.7664081692695618,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:MDB:2022-03-08
+AMPH,2022-03-10,earnings_call,0.32377827167510986,0.8918157935142517,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:AMPH:2022-03-10
+BLNK,2022-03-10,earnings_call,0.6327101349830627,0.8219773769378662,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:BLNK:2022-03-10
+FCEL,2022-03-10,earnings_call,0.3383091926574707,0.7618283987045288,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:FCEL:2022-03-10
+BLDP,2022-03-14,earnings_call,0.6904699325561523,0.878329586982727,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:BLDP:2022-03-14
+DG,2022-03-17,earnings_call,0.36305453777313235,0.8355214476585389,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:DG:2022-03-17
+CAG,2022-04-07,earnings_call,0.7580059766769409,0.940910804271698,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CAG:2022-04-07
+PLD,2022-04-19,earnings_call,0.15605663657188415,0.7887509763240814,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=1, positive=2; aggregate=positive.",strux:PLD:2022-04-19
+AAL,2022-04-21,earnings_call,0.24127426147460937,0.8784658193588257,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=2, positive=2; aggregate=positive.",strux:AAL:2022-04-21
+MMC,2022-04-21,earnings_call,0.5192380428314209,0.8267486929893494,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:MMC:2022-04-21
+CNC,2022-04-26,earnings_call,0.444934606552124,0.8087518811225891,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CNC:2022-04-26
+ENTG,2022-04-26,earnings_call,0.6838010430335999,0.8724880814552307,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:ENTG:2022-04-26
+HUBB,2022-04-26,earnings_call,0.6785048365592956,0.861187219619751,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:HUBB:2022-04-26
+MMM,2022-04-26,earnings_call,0.5401883482933044,0.8879265785217285,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:MMM:2022-04-26
+UPS,2022-04-26,earnings_call,0.49765639305114745,0.8350956559181213,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:UPS:2022-04-26
+VLO,2022-04-26,earnings_call,0.19947789907455443,0.8418330669403076,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=2, positive=2; aggregate=positive.",strux:VLO:2022-04-26
+AMT,2022-04-27,earnings_call,0.7338620781898498,0.9223006725311279,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:AMT:2022-04-27
+BCOV,2022-04-27,earnings_call,0.14858827590942383,0.7554548621177674,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=4, positive=1; aggregate=neutral.",strux:BCOV:2022-04-27
+EXTR,2022-04-27,earnings_call,0.6639357805252075,0.8516029119491577,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:EXTR:2022-04-27
+AAPL,2022-04-28,earnings_call,0.6394185304641724,0.827571177482605,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:AAPL:2022-04-28
+AMZN,2022-04-28,earnings_call,0.012837207317352295,0.8920400619506836,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=1, positive=2; aggregate=neutral.",strux:AMZN:2022-04-28
+AXTI,2022-04-28,earnings_call,0.45838758945465086,0.7597169756889344,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:AXTI:2022-04-28
+DLR,2022-04-28,earnings_call,0.6787338614463806,0.8672209858894349,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DLR:2022-04-28
+DXCM,2022-04-28,earnings_call,0.6626046776771546,0.8510581135749817,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DXCM:2022-04-28
+FSLR,2022-04-28,earnings_call,0.6661422848701477,0.8529299139976502,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:FSLR:2022-04-28
+GILD,2022-04-28,earnings_call,0.6600024104118347,0.8495467305183411,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:GILD:2022-04-28
+INTC,2022-04-28,earnings_call,0.6945735454559326,0.8834511280059815,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:INTC:2022-04-28
+KLAC,2022-04-28,earnings_call,0.7361213088035583,0.9265102863311767,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:KLAC:2022-04-28
+MO,2022-04-28,earnings_call,0.5571741461753845,0.9175852537155151,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:MO:2022-04-28
+CPT,2022-04-29,earnings_call,0.5434987187385559,0.9091350674629212,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CPT:2022-04-29
+CVX,2022-04-29,earnings_call,0.0865221619606018,0.7690930962562561,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=3, positive=1; aggregate=neutral.",strux:CVX:2022-04-29
+EBC,2022-04-29,earnings_call,0.034770500659942624,0.8228403449058532,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=1, positive=2; aggregate=neutral.",strux:EBC:2022-04-29
+ANET,2022-05-02,earnings_call,0.15639140605926513,0.8345926165580749,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=2, positive=2; aggregate=positive.",strux:ANET:2022-05-02
+CACC,2022-05-02,earnings_call,0.0,0.7867471694946289,1q,[],[],FinBERT classified 5 chunk(s) as neutral=5; aggregate=neutral.,strux:CACC:2022-05-02
+CRNT,2022-05-02,earnings_call,0.3716639518737793,0.9285373449325561,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:CRNT:2022-05-02
+MGM,2022-05-02,earnings_call,0.6612423181533813,0.8490922093391419,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:MGM:2022-05-02
+AGNC,2022-05-03,earnings_call,-0.3380765080451965,0.885016942024231,1q,[],[],"FinBERT classified 5 chunk(s) as negative=3, neutral=1, positive=1; aggregate=negative.",strux:AGNC:2022-05-03
+BGFV,2022-05-03,earnings_call,-0.35418479442596434,0.7505639910697937,1q,[],[],"FinBERT classified 5 chunk(s) as negative=3, neutral=1, positive=1; aggregate=negative.",strux:BGFV:2022-05-03
+CNDT,2022-05-03,earnings_call,-0.056255781650543214,0.8528586268424988,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=1, positive=2; aggregate=neutral.",strux:CNDT:2022-05-03
+NXPI,2022-05-03,earnings_call,0.6450005769729614,0.8295244455337525,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:NXPI:2022-05-03
+SPGI,2022-05-03,earnings_call,-0.32759644985198977,0.7251025140285492,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=3; aggregate=negative.",strux:SPGI:2022-05-03
+OKE,2022-05-04,earnings_call,0.4140793204307556,0.8790166258811951,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:OKE:2022-05-04
+UBER,2022-05-04,earnings_call,0.3654960036277771,0.8611433029174804,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:UBER:2022-05-04
+BNGO,2022-05-05,earnings_call,0.11619898080825805,0.6920179605484009,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=4, positive=1; aggregate=neutral.",strux:BNGO:2022-05-05
+CLNE,2022-05-05,earnings_call,0.5060173273086548,0.8046409010887146,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CLNE:2022-05-05
+CNSL,2022-05-05,earnings_call,0.5339195132255554,0.8481798529624939,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CNSL:2022-05-05
+CTMX,2022-05-05,earnings_call,0.4157901406288147,0.7075525283813476,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CTMX:2022-05-05
+RCL,2022-05-05,earnings_call,0.715828025341034,0.9046223163604736,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:RCL:2022-05-05
+ATRO,2022-05-06,earnings_call,-0.047649919986724854,0.7410395741462708,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=3, positive=1; aggregate=neutral.",strux:ATRO:2022-05-06
+DKNG,2022-05-06,earnings_call,0.5646840691566467,0.8922649621963501,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:DKNG:2022-05-06
+AMPH,2022-05-09,earnings_call,0.47293844223022463,0.8051974892616272,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:AMPH:2022-05-09
+BLDP,2022-05-09,earnings_call,0.6707103371620178,0.8527073502540589,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:BLDP:2022-05-09
+BLNK,2022-05-09,earnings_call,0.6822683095932007,0.8716334342956543,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:BLNK:2022-05-09
+AHCO,2022-05-10,earnings_call,0.6838542938232421,0.8703935146331787,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:AHCO:2022-05-10
+ARWR,2022-05-10,earnings_call,0.3260185122489929,0.795745587348938,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:ARWR:2022-05-10
+AVXL,2022-05-10,earnings_call,0.0,0.7919003009796143,1q,[],[],FinBERT classified 5 chunk(s) as neutral=5; aggregate=neutral.,strux:AVXL:2022-05-10
+EYE,2022-05-10,earnings_call,0.018215370178222657,0.850182056427002,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=1, positive=2; aggregate=neutral.",strux:EYE:2022-05-10
+NCLH,2022-05-10,earnings_call,0.6979932665824891,0.8881492853164673,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:NCLH:2022-05-10
+SYY,2022-05-10,earnings_call,0.7370877981185913,0.9209075689315795,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:SYY:2022-05-10
+CLPT,2022-05-11,earnings_call,0.7123468279838562,0.8544282555580139,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CLPT:2022-05-11
+DIBS,2022-05-11,earnings_call,0.6593982934951782,0.8372727990150451,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DIBS:2022-05-11
+WELL,2022-05-11,earnings_call,0.29678677320480346,0.8246648430824279,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:WELL:2022-05-11
+BIOX,2022-05-12,earnings_call,0.2744359254837036,0.7298544406890869,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:BIOX:2022-05-12
+DADA,2022-05-16,earnings_call,0.6978203654289246,0.8875211358070374,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DADA:2022-05-16
+TTWO,2022-05-16,earnings_call,0.7045650124549866,0.8939404845237732,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:TTWO:2022-05-16
+WMT,2022-05-17,earnings_call,0.35206362009048464,0.8853119134902954,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:WMT:2022-05-17
+DG,2022-05-26,earnings_call,0.38758662939071653,0.9227534890174866,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:DG:2022-05-26
+DOMO,2022-05-26,earnings_call,0.28387353420257566,0.6918415665626526,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:DOMO:2022-05-26
+CGC,2022-05-27,earnings_call,0.6559413552284241,0.8455491065979004,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CGC:2022-05-27
+AMBA,2022-05-31,earnings_call,0.39451483488082884,0.7357008457183838,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:AMBA:2022-05-31
+CRDO,2022-06-01,earnings_call,0.7102209091186523,0.8931284070014953,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CRDO:2022-06-01
+MDB,2022-06-01,earnings_call,0.5386193513870239,0.7259767889976502,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:MDB:2022-06-01
+FCEL,2022-06-09,earnings_call,0.4180896759033203,0.7636896729469299,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:FCEL:2022-06-09
+CAG,2022-07-14,earnings_call,0.6902472734451294,0.8798534631729126,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CAG:2022-07-14
+PLD,2022-07-18,earnings_call,0.5353550314903259,0.8840393781661987,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:PLD:2022-07-18
+AAL,2022-07-21,earnings_call,0.5441418409347534,0.881822144985199,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:AAL:2022-07-21
+FITB,2022-07-21,earnings_call,0.6459867358207703,0.8361464619636536,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:FITB:2022-07-21
+MMC,2022-07-21,earnings_call,0.7357440829277039,0.9244227647781372,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:MMC:2022-07-21
+SNA,2022-07-21,earnings_call,0.5191261887550354,0.8281130194664001,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:SNA:2022-07-21
+AGNC,2022-07-26,earnings_call,0.00037659406661987304,0.887899649143219,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=1, positive=2; aggregate=neutral.",strux:AGNC:2022-07-26
+CNC,2022-07-26,earnings_call,0.45091240406036376,0.7614009022712708,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CNC:2022-07-26
+HUBB,2022-07-26,earnings_call,0.7320818901062012,0.9210734724998474,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:HUBB:2022-07-26
+MMM,2022-07-26,earnings_call,0.6588100552558899,0.8473400831222534,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:MMM:2022-07-26
+UPS,2022-07-26,earnings_call,0.6666192412376404,0.8559138536453247,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:UPS:2022-07-26
+EXTR,2022-07-27,earnings_call,0.7512637495994567,0.9380969762802124,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:EXTR:2022-07-27
+NXPI,2022-07-27,earnings_call,0.4068320631980896,0.8665072441101074,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:NXPI:2022-07-27
+AAPL,2022-07-28,earnings_call,0.43049798011779783,0.7355433464050293,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:AAPL:2022-07-28
+AMT,2022-07-28,earnings_call,0.6983933091163635,0.8878902077674866,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:AMT:2022-07-28
+AMZN,2022-07-28,earnings_call,0.31118759512901306,0.7863500773906708,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:AMZN:2022-07-28
+AXTI,2022-07-28,earnings_call,0.5392572164535523,0.8634436845779419,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:AXTI:2022-07-28
+DLR,2022-07-28,earnings_call,0.6951588749885559,0.8847619533538819,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DLR:2022-07-28
+DXCM,2022-07-28,earnings_call,0.6504991292953491,0.8406260967254638,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DXCM:2022-07-28
+FSLR,2022-07-28,earnings_call,0.26197807788848876,0.7510667383670807,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=2, positive=2; aggregate=positive.",strux:FSLR:2022-07-28
+INTC,2022-07-28,earnings_call,0.3566480755805969,0.8991950392723084,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:INTC:2022-07-28
+KLAC,2022-07-28,earnings_call,0.6932225584983825,0.8827995777130127,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:KLAC:2022-07-28
+MO,2022-07-28,earnings_call,0.33831923007965087,0.7048793315887452,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:MO:2022-07-28
+PFE,2022-07-28,earnings_call,0.730655288696289,0.919328260421753,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:PFE:2022-07-28
+RCL,2022-07-28,earnings_call,0.5623835802078248,0.910034465789795,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:RCL:2022-07-28
+VLO,2022-07-28,earnings_call,0.19740372896194458,0.8193170666694641,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=2, positive=2; aggregate=positive.",strux:VLO:2022-07-28
+CPT,2022-07-29,earnings_call,0.38274086713790895,0.7505829453468322,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:CPT:2022-07-29
+CVX,2022-07-29,earnings_call,0.49640709161758423,0.8286357760429383,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CVX:2022-07-29
+EBC,2022-07-29,earnings_call,-0.03554412126541138,0.9034260511398315,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=1, positive=2; aggregate=neutral.",strux:EBC:2022-07-29
+ANET,2022-08-01,earnings_call,0.48419804573059083,0.7918629884719849,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:ANET:2022-08-01
+CACC,2022-08-01,earnings_call,-0.13353768587112427,0.7805244326591492,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=4; aggregate=neutral.",strux:CACC:2022-08-01
+CRNT,2022-08-01,earnings_call,0.7448813796043396,0.934996736049652,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CRNT:2022-08-01
+BGFV,2022-08-02,earnings_call,-0.38249251842498777,0.9306333899497986,1q,[],[],"FinBERT classified 5 chunk(s) as negative=3, neutral=1, positive=1; aggregate=negative.",strux:BGFV:2022-08-02
+CNDT,2022-08-02,earnings_call,0.1625129222869873,0.7981648802757263,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=4, positive=1; aggregate=positive.",strux:CNDT:2022-08-02
+ENTG,2022-08-02,earnings_call,0.3438125491142273,0.8792079329490662,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:ENTG:2022-08-02
+GILD,2022-08-02,earnings_call,0.3911977171897888,0.8752652287483216,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:GILD:2022-08-02
+SPGI,2022-08-02,earnings_call,0.12417753934860229,0.8303672552108765,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=2, positive=2; aggregate=neutral.",strux:SPGI:2022-08-02
+UBER,2022-08-02,earnings_call,0.2959497094154358,0.7479991436004638,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:UBER:2022-08-02
+MGM,2022-08-03,earnings_call,0.7028328061103821,0.8896605730056762,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:MGM:2022-08-03
+ARWR,2022-08-04,earnings_call,0.16396729946136473,0.7929079174995423,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=4, positive=1; aggregate=positive.",strux:ARWR:2022-08-04
+BNGO,2022-08-04,earnings_call,0.3539216876029968,0.8558480620384217,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:BNGO:2022-08-04
+CLNE,2022-08-04,earnings_call,0.19021208286285402,0.7817476868629456,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=4, positive=1; aggregate=positive.",strux:CLNE:2022-08-04
+CNSL,2022-08-04,earnings_call,0.6705173134803772,0.857455313205719,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:CNSL:2022-08-04
+CTMX,2022-08-04,earnings_call,0.3035040497779846,0.7290888905525208,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=3, positive=2; aggregate=positive.",strux:CTMX:2022-08-04
+DKNG,2022-08-05,earnings_call,0.581440019607544,0.7694744944572449,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DKNG:2022-08-05
+AMPH,2022-08-08,earnings_call,0.6357221603393555,0.8186750411987305,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:AMPH:2022-08-08
+BLNK,2022-08-08,earnings_call,0.5441115617752075,0.8554658532142639,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:BLNK:2022-08-08
+TTWO,2022-08-08,earnings_call,0.7203588485717773,0.9091302633285523,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:TTWO:2022-08-08
+AHCO,2022-08-09,earnings_call,0.716945207118988,0.9026601672172546,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:AHCO:2022-08-09
+CLPT,2022-08-09,earnings_call,0.47955797910690307,0.8079907298088074,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:CLPT:2022-08-09
+NCLH,2022-08-09,earnings_call,0.6610448718070984,0.8515653252601624,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:NCLH:2022-08-09
+OKE,2022-08-09,earnings_call,0.552412474155426,0.8518491148948669,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=2, positive=3; aggregate=positive.",strux:OKE:2022-08-09
+SYY,2022-08-09,earnings_call,0.6419865250587463,0.8256012558937073,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:SYY:2022-08-09
+ATRO,2022-08-10,earnings_call,-0.1613762855529785,0.6834674656391144,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=4; aggregate=negative.",strux:ATRO:2022-08-10
+BLDP,2022-08-10,earnings_call,0.7227188467979431,0.9105000734329224,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:BLDP:2022-08-10
+DIBS,2022-08-10,earnings_call,0.6481997966766357,0.8364578008651733,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DIBS:2022-08-10
+WELL,2022-08-10,earnings_call,0.24074794054031373,0.6769133448600769,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:WELL:2022-08-10
+EYE,2022-08-11,earnings_call,0.35832613706588745,0.8665959000587463,1q,[],[],"FinBERT classified 5 chunk(s) as negative=1, neutral=1, positive=3; aggregate=positive.",strux:EYE:2022-08-11
+WMT,2022-08-16,earnings_call,0.5865367293357849,0.7751815557479859,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:WMT:2022-08-16
+DADA,2022-08-22,earnings_call,0.6891704678535462,0.87839834690094,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DADA:2022-08-22
+DG,2022-08-25,earnings_call,0.7490208506584167,0.9355211019515991,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DG:2022-08-25
+DOMO,2022-08-25,earnings_call,0.6293020844459534,0.817986011505127,1q,[],[],"FinBERT classified 5 chunk(s) as neutral=1, positive=4; aggregate=positive.",strux:DOMO:2022-08-25
+AMBA,2022-08-30,earnings_call,-0.1535143494606018,0.7804394006729126,1q,[],[],"FinBERT classified 5 chunk(s) as negative=2, neutral=2, positive=1; aggregate=negative.",strux:AMBA:2022-08-30

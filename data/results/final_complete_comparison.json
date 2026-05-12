@@ -1,0 +1,314 @@
+{
+  "baseline_dir": "data\\results\\final_factor_complete",
+  "experiment_dir": "data\\results\\final_finbert_complete",
+  "metric_diff": {
+    "benchmark_annual_volatility": 0.0,
+    "benchmark_available": 0.0,
+    "benchmark_cagr": 0.0,
+    "benchmark_max_drawdown": 0.0,
+    "benchmark_sharpe": 0.0,
+    "benchmark_total_return": 0.0,
+    "excess_cagr": -0.012324497848935995,
+    "excess_total_return": -0.04089277559376969,
+    "max_drawdown_difference": 0.0036070871775736035,
+    "min_current_ratio": 0.0,
+    "min_value_pass_count": 0.0,
+    "rebalances": 0.0,
+    "require_positive_roe": 0.0,
+    "selection_rows": 0.0,
+    "sentiment_lookback_days": 1410.0,
+    "sentiment_signals": 200.0,
+    "sentiment_weight": 0.39999999999999997,
+    "sharpe_difference": -0.16490661059738443,
+    "strategy_annual_volatility": -0.0008228326373845019,
+    "strategy_cagr": -0.012324497848936099,
+    "strategy_max_drawdown": 0.0036070871775735758,
+    "strategy_sharpe": -0.1649066105973842,
+    "strategy_total_return": -0.04089277559376972,
+    "trades": 1.0,
+    "use_debt_asset_filter": 0.0
+  },
+  "holding_changes": [
+    {
+      "date": "2024-10-01",
+      "added": [],
+      "removed": [],
+      "unchanged_count": 4
+    },
+    {
+      "date": "2025-01-02",
+      "added": [],
+      "removed": [],
+      "unchanged_count": 5
+    },
+    {
+      "date": "2025-04-01",
+      "added": [
+        "CAG",
+        "HUBB",
+        "NXPI"
+      ],
+      "removed": [
+        "AMPH",
+        "CVX",
+        "PLD"
+      ],
+      "unchanged_count": 7
+    },
+    {
+      "date": "2025-07-01",
+      "added": [
+        "CAG",
+        "HUBB",
+        "NXPI"
+      ],
+      "removed": [
+        "AMPH",
+        "CVX",
+        "PLD"
+      ],
+      "unchanged_count": 7
+    },
+    {
+      "date": "2025-10-01",
+      "added": [
+        "HUBB",
+        "NXPI",
+        "OKE"
+      ],
+      "removed": [
+        "AMPH",
+        "CVX",
+        "PLD"
+      ],
+      "unchanged_count": 7
+    }
+  ],
+  "score_changes": [
+    {
+      "as_of_date": "2024-10-01",
+      "ticker": "KLAC",
+      "final_score_baseline": 0.65,
+      "final_score_experiment": 0.2481583351905519,
+      "sentiment_signal": 0.6697361080157469,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.40184166480944816
+    },
+    {
+      "as_of_date": "2025-01-02",
+      "ticker": "KLAC",
+      "final_score_baseline": 0.56,
+      "final_score_experiment": 0.1581583351905519,
+      "sentiment_signal": 0.6697361080157469,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.40184166480944816
+    },
+    {
+      "as_of_date": "2025-01-02",
+      "ticker": "CAG",
+      "final_score_baseline": 0.4800000000000001,
+      "final_score_experiment": 0.0983736284976225,
+      "sentiment_signal": 0.6360439525039626,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.3816263715023776
+    },
+    {
+      "as_of_date": "2024-10-01",
+      "ticker": "CAG",
+      "final_score_baseline": 0.55,
+      "final_score_experiment": 0.1683736284976225,
+      "sentiment_signal": 0.6360439525039626,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.38162637150237755
+    },
+    {
+      "as_of_date": "2025-10-01",
+      "ticker": "CAG",
+      "final_score_baseline": 0.2666666666666667,
+      "final_score_experiment": -0.1149597048357108,
+      "sentiment_signal": 0.6360439525039626,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.38162637150237755
+    },
+    {
+      "as_of_date": "2025-01-02",
+      "ticker": "SYY",
+      "final_score_baseline": 0.56,
+      "final_score_experiment": 0.2035698165094613,
+      "sentiment_signal": 0.5940503058175645,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.3564301834905388
+    },
+    {
+      "as_of_date": "2024-10-01",
+      "ticker": "SYY",
+      "final_score_baseline": 0.6,
+      "final_score_experiment": 0.2435698165094613,
+      "sentiment_signal": 0.5940503058175645,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.3564301834905387
+    },
+    {
+      "as_of_date": "2025-04-01",
+      "ticker": "UPS",
+      "final_score_baseline": 0.39375,
+      "final_score_experiment": 0.0639048002428086,
+      "sentiment_signal": 0.5497419995953189,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.3298451997571914
+    },
+    {
+      "as_of_date": "2025-07-01",
+      "ticker": "UPS",
+      "final_score_baseline": 0.3878787878787879,
+      "final_score_experiment": 0.0580335881215965,
+      "sentiment_signal": 0.5497419995953189,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.3298451997571914
+    },
+    {
+      "as_of_date": "2025-10-01",
+      "ticker": "UPS",
+      "final_score_baseline": 0.406060606060606,
+      "final_score_experiment": 0.0762154063034147,
+      "sentiment_signal": 0.5497419995953189,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.3298451997571913
+    },
+    {
+      "as_of_date": "2025-10-01",
+      "ticker": "PFE",
+      "final_score_baseline": 0.3393939393939394,
+      "final_score_experiment": 0.0133638416785336,
+      "sentiment_signal": 0.5433834961923429,
+      "sentiment_event_count": 2.0,
+      "score_delta": -0.3260300977154058
+    },
+    {
+      "as_of_date": "2025-07-01",
+      "ticker": "PFE",
+      "final_score_baseline": 0.3151515151515151,
+      "final_score_experiment": -0.0108785825638906,
+      "sentiment_signal": 0.5433834961923429,
+      "sentiment_event_count": 2.0,
+      "score_delta": -0.32603009771540575
+    },
+    {
+      "as_of_date": "2025-04-01",
+      "ticker": "PFE",
+      "final_score_baseline": 0.31875,
+      "final_score_experiment": -0.0072800977154057,
+      "sentiment_signal": 0.5433834961923429,
+      "sentiment_event_count": 2.0,
+      "score_delta": -0.3260300977154057
+    },
+    {
+      "as_of_date": "2025-04-01",
+      "ticker": "CRNT",
+      "final_score_baseline": 0.428125,
+      "final_score_experiment": 0.1301258008211464,
+      "sentiment_signal": 0.4966653319647559,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.2979991991788536
+    },
+    {
+      "as_of_date": "2025-10-01",
+      "ticker": "CRNT",
+      "final_score_baseline": 0.4393939393939393,
+      "final_score_experiment": 0.1413947402150858,
+      "sentiment_signal": 0.4966653319647559,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.2979991991788535
+    },
+    {
+      "as_of_date": "2025-07-01",
+      "ticker": "CRNT",
+      "final_score_baseline": 0.4272727272727272,
+      "final_score_experiment": 0.1292735280938737,
+      "sentiment_signal": 0.4966653319647559,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.2979991991788535
+    },
+    {
+      "as_of_date": "2025-07-01",
+      "ticker": "OKE",
+      "final_score_baseline": 0.4424242424242424,
+      "final_score_experiment": 0.155719725293616,
+      "sentiment_signal": 0.4778408618843772,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.2867045171306264
+    },
+    {
+      "as_of_date": "2025-04-01",
+      "ticker": "OKE",
+      "final_score_baseline": 0.4375,
+      "final_score_experiment": 0.1507954828693736,
+      "sentiment_signal": 0.4778408618843772,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.2867045171306264
+    },
+    {
+      "as_of_date": "2025-04-01",
+      "ticker": "FSLR",
+      "final_score_baseline": 0.396875,
+      "final_score_experiment": 0.1455003810499104,
+      "sentiment_signal": 0.4189576982501492,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.2513746189500896
+    },
+    {
+      "as_of_date": "2025-07-01",
+      "ticker": "FSLR",
+      "final_score_baseline": 0.396969696969697,
+      "final_score_experiment": 0.1455950780196074,
+      "sentiment_signal": 0.4189576982501492,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.2513746189500896
+    },
+    {
+      "as_of_date": "2025-10-01",
+      "ticker": "FSLR",
+      "final_score_baseline": 0.403030303030303,
+      "final_score_experiment": 0.1516556840802135,
+      "sentiment_signal": 0.4189576982501492,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.2513746189500895
+    },
+    {
+      "as_of_date": "2025-01-02",
+      "ticker": "AAPL",
+      "final_score_baseline": 0.7200000000000001,
+      "final_score_experiment": 0.4837650503554451,
+      "sentiment_signal": 0.3937249160742582,
+      "sentiment_event_count": 3.0,
+      "score_delta": -0.236234949644555
+    },
+    {
+      "as_of_date": "2025-04-01",
+      "ticker": "SNA",
+      "final_score_baseline": 0.36875,
+      "final_score_experiment": 0.1332209286252369,
+      "sentiment_signal": 0.3925484522912718,
+      "sentiment_event_count": 2.0,
+      "score_delta": -0.23552907137476312
+    },
+    {
+      "as_of_date": "2025-07-01",
+      "ticker": "SNA",
+      "final_score_baseline": 0.3757575757575758,
+      "final_score_experiment": 0.1402285043828127,
+      "sentiment_signal": 0.3925484522912718,
+      "sentiment_event_count": 2.0,
+      "score_delta": -0.2355290713747631
+    },
+    {
+      "as_of_date": "2025-10-01",
+      "ticker": "SNA",
+      "final_score_baseline": 0.3818181818181818,
+      "final_score_experiment": 0.1462891104434187,
+      "sentiment_signal": 0.3925484522912718,
+      "sentiment_event_count": 2.0,
+      "score_delta": -0.2355290713747631
+    }
+  ]
+}

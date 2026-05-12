@@ -1,0 +1,23 @@
+[project]
+name = "llm-augmented-us-equity-strategy"
+version = "0.1.0"
+description = "U.S. equity value-quality factor strategy augmented with FinBERT transcript sentiment."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "pydantic>=2.0",
+    "torch>=2.3",
+    "transformers>=4.40",
+    "datasets>=2.20",
+    "yahooquery>=2.4.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

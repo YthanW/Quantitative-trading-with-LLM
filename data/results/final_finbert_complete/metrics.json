@@ -1,0 +1,24 @@
+{
+  "strategy": {
+    "total_return": -0.2382192478471754,
+    "cagr": -0.06593651696781777,
+    "annual_volatility": 0.08332673583435461,
+    "sharpe": -0.7798522019109922,
+    "max_drawdown": -0.2877327829118077
+  },
+  "benchmark": {
+    "total_return": 0.5203535409831759,
+    "cagr": 0.11073644930035531,
+    "annual_volatility": 0.1801778636607923,
+    "sharpe": 0.6752522300941717,
+    "max_drawdown": -0.24496391141213636
+  },
+  "summary": {
+    "benchmark": "SPY",
+    "benchmark_available": true,
+    "excess_total_return": -0.7585727888303513,
+    "excess_cagr": -0.17667296626817308,
+    "sharpe_difference": -1.455104432005164,
+    "max_drawdown_difference": -0.042768871499671346
+  }
+}

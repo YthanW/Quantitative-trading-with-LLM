@@ -1,0 +1,7 @@
+date,targets,reason
+2024-10-01,"CAG,SYY,KLAC,BIOX",quarterly_rebalance
+2025-01-02,"CAG,KLAC,SYY,AAPL,BIOX",quarterly_rebalance
+2025-04-01,"PFE,UPS,CAG,VLO,CRNT,HUBB,SNA,FSLR,OKE,NXPI",quarterly_rebalance
+2025-04-04,,market_stop
+2025-07-01,"PFE,UPS,CAG,VLO,CRNT,SNA,HUBB,FSLR,OKE,NXPI",quarterly_rebalance
+2025-10-01,"CAG,PFE,UPS,VLO,CRNT,SNA,HUBB,FSLR,NXPI,OKE",quarterly_rebalance
